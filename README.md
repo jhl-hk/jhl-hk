@@ -27,13 +27,13 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C230%20hrs%2013%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-62.87%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-66.29%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 205.2 kB Used in GitHub's Storage 
+> 📦 205.9 kB Used in GitHub's Storage 
  > 
-> 🏆 13,865 Contributions in the Year 2026
+> 🏆 13,884 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -44,21 +44,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                11779 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.78 % 
-🌆 Daytime                27550 commits       █████████░░░░░░░░░░░░░░░░   36.92 % 
-🌃 Evening                23584 commits       ████████░░░░░░░░░░░░░░░░░   31.60 % 
-🌙 Night                  11715 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.70 % 
+🌞 Morning                11824 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.83 % 
+🌆 Daytime                27554 commits       █████████░░░░░░░░░░░░░░░░   36.90 % 
+🌃 Evening                23584 commits       ████████░░░░░░░░░░░░░░░░░   31.58 % 
+🌙 Night                  11715 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   11933 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.99 % 
-Tuesday                  11230 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
-Wednesday                17796 commits       ██████░░░░░░░░░░░░░░░░░░░   23.85 % 
-Thursday                 10702 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.34 % 
-Friday                   9000 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.06 % 
-Saturday                 6366 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
-Sunday                   7601 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
+Monday                   11982 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
+Tuesday                  11230 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.04 % 
+Wednesday                17796 commits       ██████░░░░░░░░░░░░░░░░░░░   23.83 % 
+Thursday                 10702 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.33 % 
+Friday                   9000 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.05 % 
+Saturday                 6366 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.52 % 
+Sunday                   7601 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.18 % 
 ```
 
 
@@ -122,9 +122,9 @@ Sonnet                   138 lines           ░░░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               57 repos            ██████████░░░░░░░░░░░░░░░   38.78 % 
-Python                   13 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.84 % 
-Vue                      9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
+TypeScript               58 repos            ██████████░░░░░░░░░░░░░░░   39.19 % 
+Python                   13 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.78 % 
+Vue                      9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
 Nix                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
 CSS                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
 ```
@@ -136,5 +136,5 @@ CSS                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/jhl-hk/jhl-hk/main/assets/bar_graph.png)
 
 
- Last Updated on 14/12/2026 00:54:28 UTC
+ Last Updated on 14/12/2026 06:45:52 UTC
 <!--END_SECTION:waka-->

@@ -122,9 +122,9 @@ Qwen                     56 lines            ░░░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               59 repos            ██████████░░░░░░░░░░░░░░░   39.33 % 
-Python                   13 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.67 % 
-Vue                      9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
+TypeScript               59 repos            ██████████░░░░░░░░░░░░░░░   39.60 % 
+Python                   12 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
+Vue                      9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
 Nix                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
 CSS                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
 ```
@@ -136,5 +136,5 @@ CSS                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/jhl-hk/jhl-hk/main/assets/bar_graph.png)
 
 
- Last Updated on 16/12/2026 06:33:56 UTC
+ Last Updated on 16/12/2026 12:34:31 UTC
 <!--END_SECTION:waka-->

@@ -23,9 +23,9 @@
 # WakaTime:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C118%20hrs%2058%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C122%20hrs%2015%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C249%20hrs%2047%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C255%20hrs%2047%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-71.21%20million%20lines%20of%20code-blue?style=flat)
 
@@ -33,7 +33,7 @@
 
 > 📦 206.2 kB Used in GitHub's Storage 
  > 
-> 🏆 14,157 Contributions in the Year 2026
+> 🏆 14,159 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -44,7 +44,7 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                13396 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.28 % 
+🌞 Morning                13398 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.28 % 
 🌆 Daytime                29943 commits       █████████░░░░░░░░░░░░░░░░   36.39 % 
 🌃 Evening                25662 commits       ████████░░░░░░░░░░░░░░░░░   31.19 % 
 🌙 Night                  13276 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
@@ -55,7 +55,7 @@
 Monday                   13206 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
 Tuesday                  12679 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.41 % 
 Wednesday                19020 commits       ██████░░░░░░░░░░░░░░░░░░░   23.12 % 
-Thursday                 11607 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+Thursday                 11609 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
 Friday                   10239 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.44 % 
 Saturday                 7161 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
 Sunday                   8365 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.17 % 
@@ -68,53 +68,53 @@ Sunday                   8365 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Markdown                 24 hrs 6 mins       ███████░░░░░░░░░░░░░░░░░░   29.85 % 
-Other                    20 hrs 46 mins      ██████░░░░░░░░░░░░░░░░░░░   25.71 % 
-TypeScript               8 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
-Go                       5 hrs 57 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.37 % 
-Image (png)              4 hrs 35 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 % 
+Markdown                 20 hrs 10 mins      ███████░░░░░░░░░░░░░░░░░░   28.39 % 
+Other                    18 hrs 53 mins      ███████░░░░░░░░░░░░░░░░░░   26.59 % 
+TypeScript               6 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.68 % 
+Go                       4 hrs 58 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.00 % 
+Swift                    4 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.73 % 
 
 🔥 Editors: 
-OMP                      75 hrs 26 mins      ███████████████████████░░   93.38 % 
-Wakatime                 3 hrs 28 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
-GrokBot                  1 hr 20 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
-Antigravity CLI          17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
-Zed                      8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
+OMP                      65 hrs 46 mins      ███████████████████████░░   92.57 % 
+Wakatime                 3 hrs 30 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
+GrokBot                  1 hr 17 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
+Antigravity CLI          17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
+Zed                      8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
 
 🐱‍💻 Projects: 
-JianyueLab               19 hrs 36 mins      ██████░░░░░░░░░░░░░░░░░░░   24.27 % 
-vMap                     8 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.76 % 
-CeruleanAviationNetwork  7 hrs 59 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.89 % 
-6008-strata              5 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.31 % 
-Personal                 4 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.14 % 
+JianyueLab               20 hrs 11 mins      ███████░░░░░░░░░░░░░░░░░░   28.43 % 
+vMap                     8 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.24 % 
+6008-strata              6 hrs 34 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
+CeruleanAviationNetwork  4 hrs 13 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.94 % 
+ijune                    3 hrs 46 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.31 % 
 
 💻 Operating System: 
-Mac                      55 hrs 54 mins      █████████████████░░░░░░░░   69.21 % 
-Linux                    24 hrs 52 mins      ████████░░░░░░░░░░░░░░░░░   30.79 % 
+Mac                      50 hrs 5 mins       ██████████████████░░░░░░░   70.50 % 
+Linux                    20 hrs 57 mins      ███████░░░░░░░░░░░░░░░░░░   29.50 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 80 hrs 24 mins (99.54%)
+⏱ AI Coding Time: 70 hrs 46 mins (99.6%)
 
-✍️ 45,358 lines written by AI, 15 lines written by hand (99.97% AI-written)
+✍️ 44,498 lines written by AI, 15 lines written by hand (99.97% AI-written)
 
-🔤 5,512,574,848 Input Tokens, 22,178,488 Output Tokens
+🔤 5,024,301,220 Input Tokens, 20,379,371 Output Tokens
 
-💵 $24788.07 Estimated AI Cost This Week
+💵 $23090.48 Estimated AI Cost This Week
 
-🧠 36016 AI Sessions, 5002 AI Prompts
+🧠 31602 AI Sessions, 4604 AI Prompts
 
-Opus                     41,191 lines        ███████████████████████░░   90.35 % 
-Fable                    3,904 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   08.56 % 
-OMP                      293 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.64 % 
-Sonnet                   138 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
-Qwen                     56 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+Opus                     40,018 lines        ██████████████████████░░░   89.93 % 
+Fable                    3,904 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   08.77 % 
+OMP                      266 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
+Sonnet                   138 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+GPT                      132 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.97% of written lines came from AI
-📝 Concise Prompter — average 438 characters per prompt
+📝 Concise Prompter — average 430 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
 🚀 High AI Trust — 0.03% of changed lines were hand-edited
 ```
@@ -136,5 +136,5 @@ CSS                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/jhl-hk/jhl-hk/main/assets/bar_graph.png)
 
 
- Last Updated on 16/12/2026 18:31:02 UTC
+ Last Updated on 17/12/2026 00:44:19 UTC
 <!--END_SECTION:waka-->

@@ -33,7 +33,7 @@
 
 > 📦 206.2 kB Used in GitHub's Storage 
  > 
-> 🏆 14,159 Contributions in the Year 2026
+> 🏆 14,173 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -44,21 +44,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                13398 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.28 % 
-🌆 Daytime                29943 commits       █████████░░░░░░░░░░░░░░░░   36.39 % 
-🌃 Evening                25662 commits       ████████░░░░░░░░░░░░░░░░░   31.19 % 
-🌙 Night                  13276 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
+🌞 Morning                13400 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.28 % 
+🌆 Daytime                29955 commits       █████████░░░░░░░░░░░░░░░░   36.40 % 
+🌃 Evening                25662 commits       ████████░░░░░░░░░░░░░░░░░   31.18 % 
+🌙 Night                  13276 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.13 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
 Monday                   13206 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
 Tuesday                  12679 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.41 % 
-Wednesday                19020 commits       ██████░░░░░░░░░░░░░░░░░░░   23.12 % 
-Thursday                 11609 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+Wednesday                19020 commits       ██████░░░░░░░░░░░░░░░░░░░   23.11 % 
+Thursday                 11623 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
 Friday                   10239 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.44 % 
 Saturday                 7161 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
-Sunday                   8365 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.17 % 
+Sunday                   8365 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.16 % 
 ```
 
 
@@ -122,9 +122,9 @@ GPT                      132 lines           ░░░░░░░░░░░�
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               59 repos            ██████████░░░░░░░░░░░░░░░   39.60 % 
-Python                   12 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
-Vue                      9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
+TypeScript               60 repos            ██████████░░░░░░░░░░░░░░░   40.00 % 
+Python                   12 repos            ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
+Vue                      9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
 Nix                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
 CSS                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
 ```
@@ -136,5 +136,5 @@ CSS                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/jhl-hk/jhl-hk/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 00:44:19 UTC
+ Last Updated on 17/12/2026 06:35:17 UTC
 <!--END_SECTION:waka-->

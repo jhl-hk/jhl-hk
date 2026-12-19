@@ -23,15 +23,15 @@
 # WakaTime:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C126%20hrs%2050%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C132%20hrs%2020%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C263%20hrs%2042%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C270%20hrs%2025%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-71.22%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 206.2 kB Used in GitHub's Storage 
+> 📦 206.3 kB Used in GitHub's Storage 
  > 
 > 🏆 14,203 Contributions in the Year 2026
  > 
@@ -68,55 +68,55 @@ Sunday                   8365 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Markdown                 19 hrs 37 mins      ███████░░░░░░░░░░░░░░░░░░   29.30 % 
-Other                    19 hrs 20 mins      ███████░░░░░░░░░░░░░░░░░░   28.89 % 
-TypeScript               5 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
-Swift                    5 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
-Go                       4 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
+Other                    18 hrs 51 mins      ███████░░░░░░░░░░░░░░░░░░   29.98 % 
+Markdown                 17 hrs 2 mins       ███████░░░░░░░░░░░░░░░░░░   27.07 % 
+TypeScript               5 hrs 22 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.55 % 
+Swift                    4 hrs 26 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
+Go                       4 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.91 % 
 
 🔥 Editors: 
-OMP                      61 hrs 1 min        ███████████████████████░░   91.12 % 
-Wakatime                 4 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
-GrokBot                  1 hr 12 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
-Antigravity CLI          17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
-Zed                      8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
+OMP                      56 hrs 33 mins      ██████████████████████░░░   89.89 % 
+Wakatime                 4 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.56 % 
+GrokBot                  1 hr 9 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
+Antigravity CLI          17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+Zed                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
 
 🐱‍💻 Projects: 
-JianyueLab               21 hrs 46 mins      ████████░░░░░░░░░░░░░░░░░   32.52 % 
-vMap                     8 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.98 % 
-6008-strata              7 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.35 % 
-ijune                    3 hrs 46 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
-CeruleanAviationNetwork  3 hrs 1 min         █░░░░░░░░░░░░░░░░░░░░░░░░   04.51 % 
+JianyueLab               19 hrs 54 mins      ████████░░░░░░░░░░░░░░░░░   31.64 % 
+vMap                     8 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.82 % 
+6008-strata              6 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
+ijune                    3 hrs 46 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
+net-api                  2 hrs 45 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.38 % 
 
 💻 Operating System: 
-Mac                      47 hrs 19 mins      ██████████████████░░░░░░░   70.65 % 
-Linux                    19 hrs 39 mins      ███████░░░░░░░░░░░░░░░░░░   29.35 % 
+Mac                      43 hrs 7 mins       █████████████████░░░░░░░░   68.54 % 
+Linux                    19 hrs 47 mins      ████████░░░░░░░░░░░░░░░░░   31.46 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 66 hrs 41 mins (99.58%)
+⏱ AI Coding Time: 62 hrs 44 mins (99.7%)
 
-✍️ 39,407 lines written by AI, 15 lines written by hand (99.96% AI-written)
+✍️ 33,771 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 4,514,610,851 Input Tokens, 18,814,463 Output Tokens
+🔤 4,024,083,063 Input Tokens, 16,712,952 Output Tokens
 
-💵 $21606.58 Estimated AI Cost This Week
+💵 $19542.01 Estimated AI Cost This Week
 
-🧠 27993 AI Sessions, 4271 AI Prompts
+🧠 24421 AI Sessions, 3705 AI Prompts
 
-Opus                     34,993 lines        ██████████████████████░░░   88.80 % 
-Fable                    3,904 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   09.91 % 
-OMP                      225 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
-Sonnet                   138 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
-GPT                      132 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
+Opus                     29,539 lines        ██████████████████████░░░   87.37 % 
+Fable                    3,904 lines         ███░░░░░░░░░░░░░░░░░░░░░░   11.55 % 
+OMP                      225 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
+GPT                      132 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+Qwen                     8 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.96% of written lines came from AI
-📝 Concise Prompter — average 405 characters per prompt
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 414 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
-🚀 High AI Trust — 0.04% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -136,5 +136,5 @@ CSS                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/jhl-hk/jhl-hk/main/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 18:32:28 UTC
+ Last Updated on 19/12/2026 00:41:20 UTC
 <!--END_SECTION:waka-->
